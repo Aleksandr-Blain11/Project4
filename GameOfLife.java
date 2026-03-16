@@ -4,7 +4,7 @@ import java.nio.file.Path;
 import java.util.Scanner;
 
 /*
-    Author(s): Name(s)
+    Author(s): Aleksandr Blain, Dom Pathuis
  */
 
 // This class implements the board and game logic for Game of Life game.
